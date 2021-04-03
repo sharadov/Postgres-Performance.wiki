@@ -9,17 +9,9 @@ PostgreSQL devises a query plan for each query it receives. To see this plan, we
 
 The structure of a query plan is a tree of plan nodes. The nodes in the lower level of the tree are scan nodes. They return raw rows from a table. There are different types of scan nodes for different methods of accessing the table. The EXPLAIN output has a line for each node in the plan tree.
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-world=# EXPLAIN SELECT * FROM city t1,country t2 WHERE id>100 AND t1.population>700000 AND t2.population<7000000;
+
+
+EXPLAIN SELECT * FROM city t1,country t2 WHERE id>100 AND t1.population>700000 AND t2.population<7000000;
                                QUERY PLAN                                
 --------------------------------------------------------------------------
 Nested Loop  (cost=0.00..734.81 rows=50662 width=144)
