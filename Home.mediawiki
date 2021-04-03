@@ -1,0 +1,16 @@
+Performance Cheat Sheet
+
+https://severalnines.com/database-blog/performance-cheat-sheet-postgresql
+
+Reading an Explain Plan
+
+https://thoughtbot.com/blog/reading-an-explain-analyze-query-plan
+
+https://www.postgresql.org/docs/13/using-explain.html
+
+
+Nested Join vs Merge Join vs Hash Join in PostgreSQL
+
+https://stackoverflow.com/questions/49023821/nested-join-vs-merge-join-vs-hash-join-in-postgresql
+
+
